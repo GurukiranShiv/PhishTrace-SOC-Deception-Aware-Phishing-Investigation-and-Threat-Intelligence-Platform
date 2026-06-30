@@ -1,0 +1,464 @@
+[
+  {
+    "brand": "Microsoft",
+    "keywords": [
+      "microsoft",
+      "office 365",
+      "m365",
+      "outlook",
+      "onedrive",
+      "teams",
+      "azure"
+    ],
+    "allowed_domains": [
+      "microsoft.com",
+      "live.com",
+      "office.com",
+      "office365.com",
+      "outlook.com",
+      "microsoftonline.com",
+      "windows.net",
+      "azure.com",
+      "sharepoint.com"
+    ]
+  },
+  {
+    "brand": "Google",
+    "keywords": [
+      "google",
+      "gmail",
+      "google workspace",
+      "drive",
+      "google docs"
+    ],
+    "allowed_domains": [
+      "google.com",
+      "gmail.com",
+      "googleusercontent.com",
+      "gstatic.com",
+      "accounts.google.com"
+    ]
+  },
+  {
+    "brand": "PayPal",
+    "keywords": [
+      "paypal",
+      "paypal account",
+      "paypal security"
+    ],
+    "allowed_domains": [
+      "paypal.com",
+      "paypalobjects.com"
+    ]
+  },
+  {
+    "brand": "Amazon",
+    "keywords": [
+      "amazon",
+      "aws",
+      "amazon pay",
+      "amazon prime"
+    ],
+    "allowed_domains": [
+      "amazon.com",
+      "amazonaws.com",
+      "aws.amazon.com",
+      "amazonpay.com"
+    ]
+  },
+  {
+    "brand": "Apple",
+    "keywords": [
+      "apple",
+      "icloud",
+      "apple id",
+      "app store"
+    ],
+    "allowed_domains": [
+      "apple.com",
+      "icloud.com",
+      "mzstatic.com"
+    ]
+  },
+  {
+    "brand": "DocuSign",
+    "keywords": [
+      "docusign",
+      "document to sign",
+      "envelope"
+    ],
+    "allowed_domains": [
+      "docusign.com",
+      "docusign.net"
+    ]
+  },
+  {
+    "brand": "DHL",
+    "keywords": [
+      "dhl",
+      "shipment",
+      "parcel",
+      "delivery"
+    ],
+    "allowed_domains": [
+      "dhl.com",
+      "dhl-usa.com"
+    ]
+  },
+  {
+    "brand": "FedEx",
+    "keywords": [
+      "fedex",
+      "shipment",
+      "delivery exception",
+      "tracking number"
+    ],
+    "allowed_domains": [
+      "fedex.com"
+    ]
+  },
+  {
+    "brand": "Adobe",
+    "keywords": [
+      "adobe",
+      "acrobat",
+      "creative cloud",
+      "pdf document"
+    ],
+    "allowed_domains": [
+      "adobe.com",
+      "acrobat.com",
+      "adobe.io"
+    ]
+  },
+  {
+    "brand": "LinkedIn",
+    "keywords": [
+      "linkedin",
+      "inmail",
+      "connection request"
+    ],
+    "allowed_domains": [
+      "linkedin.com",
+      "licdn.com"
+    ]
+  },
+  {
+    "brand": "GitHub",
+    "keywords": [
+      "github",
+      "repository",
+      "pull request",
+      "security alert"
+    ],
+    "allowed_domains": [
+      "github.com",
+      "githubusercontent.com"
+    ]
+  },
+  {
+    "brand": "Chase",
+    "keywords": [
+      "chase",
+      "jpmorgan",
+      "jpmorgan chase"
+    ],
+    "allowed_domains": [
+      "chase.com",
+      "jpmorganchase.com"
+    ]
+  },
+  {
+    "brand": "Bank of America",
+    "keywords": [
+      "bank of america",
+      "boa",
+      "bofa"
+    ],
+    "allowed_domains": [
+      "bankofamerica.com",
+      "bofa.com"
+    ]
+  },
+  {
+    "brand": "Coinbase",
+    "keywords": [
+      "coinbase",
+      "crypto wallet",
+      "wallet verification"
+    ],
+    "allowed_domains": [
+      "coinbase.com",
+      "coinbasecloud.dev"
+    ]
+  },
+  {
+    "brand": "University / School",
+    "keywords": [
+      "student account",
+      "university email",
+      "campus login",
+      "school portal",
+      "blackboard",
+      "canvas",
+      "financial aid"
+    ],
+    "allowed_domains": []
+  },
+  {
+    "brand": "Binance",
+    "keywords": [
+      "binance",
+      "binance account",
+      "binance wallet",
+      "withdraw successful",
+      "withdrawal",
+      "crypto exchange"
+    ],
+    "allowed_domains": [
+      "binance.com",
+      "bnbstatic.com",
+      "binance.us",
+      "binance.org",
+      "mgdirectmail.binance.com",
+      "email.mgdirectmail.binance.com"
+    ]
+  },
+  {
+    "brand": "QuantInsti",
+    "keywords": [
+      "quantinsti",
+      "momentum trading",
+      "quantra"
+    ],
+    "allowed_domains": [
+      "quantinsti.com",
+      "quantra.quantinsti.com",
+      "quantra.com",
+      "click.quantinsti.com",
+      "email.quantinsti.com",
+      "em.quantinsti.com"
+    ]
+  },
+  {
+    "brand": "Brazilian Traffic Authority / DETRAN",
+    "keywords": [
+      "sistema nacional de trânsito",
+      "sistema nacional de transito",
+      "detran",
+      "departamento estadual de trânsito",
+      "departamento estadual de transito",
+      "multa de trânsito",
+      "multa de transito",
+      "multa",
+      "veículo cadastrado",
+      "veiculo cadastrado"
+    ],
+    "allowed_domains": [
+      "gov.br",
+      "detran.gov.br",
+      "denatran.gov.br",
+      "senatran.gov.br"
+    ]
+  },
+  {
+    "brand": "Otto",
+    "keywords": [
+      "otto",
+      "otto newsletter"
+    ],
+    "allowed_domains": [
+      "otto.de",
+      "newsletter.otto.de"
+    ]
+  },
+  {
+    "brand": "KetoXplode",
+    "keywords": [
+      "ketoxplode",
+      "keto xplode"
+    ],
+    "allowed_domains": []
+  },
+  {
+    "brand": "Bradesco / Livelo",
+    "keywords": [
+      "bradesco",
+      "livelo",
+      "banco do bradesco",
+      "cliente prime",
+      "pontos livelo",
+      "cartão tem pontos"
+    ],
+    "allowed_domains": [
+      "bradesco.com.br",
+      "banco.bradesco",
+      "livelo.com.br"
+    ]
+  },
+  {
+    "brand": "Itaú",
+    "keywords": [
+      "itau",
+      "itaú",
+      "banco itau",
+      "banco itaú",
+      "itaucard"
+    ],
+    "allowed_domains": [
+      "itau.com.br",
+      "itaucard.com.br"
+    ]
+  },
+  {
+    "brand": "Nubank",
+    "keywords": [
+      "nubank",
+      "nu bank",
+      "roxinho"
+    ],
+    "allowed_domains": [
+      "nubank.com.br",
+      "nu.com.br"
+    ]
+  },
+  {
+    "brand": "Mercado Livre",
+    "keywords": [
+      "mercado livre",
+      "mercadolivre",
+      "mercado pago",
+      "mercadopago"
+    ],
+    "allowed_domains": [
+      "mercadolivre.com.br",
+      "mercadopago.com.br",
+      "mercadolibre.com"
+    ]
+  },
+  {
+    "brand": "Correios",
+    "keywords": [
+      "correios",
+      "rastreamento correios",
+      "taxa de entrega",
+      "encomenda"
+    ],
+    "allowed_domains": [
+      "correios.com.br",
+      "correios.com"
+    ]
+  },
+  {
+    "brand": "Receita Federal",
+    "keywords": [
+      "receita federal",
+      "imposto de renda",
+      "cpf pendente",
+      "regularize seu cpf"
+    ],
+    "allowed_domains": [
+      "gov.br",
+      "receita.fazenda.gov.br"
+    ]
+  },
+  {
+    "brand": "Netflix",
+    "keywords": [
+      "netflix",
+      "netflix account",
+      "streaming subscription"
+    ],
+    "allowed_domains": [
+      "netflix.com",
+      "netflix.net"
+    ]
+  },
+  {
+    "brand": "Meta / Facebook",
+    "keywords": [
+      "facebook",
+      "meta business",
+      "business manager",
+      "instagram",
+      "copyright violation",
+      "page restricted"
+    ],
+    "allowed_domains": [
+      "facebook.com",
+      "fb.com",
+      "meta.com",
+      "instagram.com"
+    ]
+  },
+  {
+    "brand": "Dropbox",
+    "keywords": [
+      "dropbox",
+      "dropbox document",
+      "shared folder"
+    ],
+    "allowed_domains": [
+      "dropbox.com",
+      "dropboxusercontent.com"
+    ]
+  },
+  {
+    "brand": "Intuit / QuickBooks",
+    "keywords": [
+      "intuit",
+      "quickbooks",
+      "quickbooks invoice"
+    ],
+    "allowed_domains": [
+      "intuit.com",
+      "quickbooks.com"
+    ]
+  },
+  {
+    "brand": "USPS",
+    "keywords": [
+      "usps",
+      "postal service",
+      "delivery exception",
+      "package held"
+    ],
+    "allowed_domains": [
+      "usps.com"
+    ]
+  },
+  {
+    "brand": "UPS",
+    "keywords": [
+      "ups",
+      "ups package",
+      "ups tracking"
+    ],
+    "allowed_domains": [
+      "ups.com"
+    ]
+  },
+  {
+    "brand": "Steam",
+    "keywords": [
+      "steam",
+      "steam account",
+      "steam wallet"
+    ],
+    "allowed_domains": [
+      "steampowered.com",
+      "steamcommunity.com"
+    ]
+  },
+  {
+    "brand": "WhatsApp",
+    "keywords": [
+      "whatsapp",
+      "whatsapp security",
+      "whatsapp verification"
+    ],
+    "allowed_domains": [
+      "whatsapp.com"
+    ]
+  }
+]

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Generated reports and scans
+reports/
+output/
+corpus_audit_out/
+corpus_audit_network_250/
+
+# Local datasets / phishing samples
+phishing_pot/
+*.eml
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ZIP files
+*.zip
